@@ -292,3 +292,9 @@ body.sub>.ft{margin-top:auto}
 .rv{opacity:0;transform:translateY(16px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+/* 영문 핵심 용어 */
+.serif{font-family:'Instrument Serif',Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.01em}
+.h2.serif.core{font-size:clamp(2.4rem,4.2vw,3.6rem);line-height:1.05;letter-spacing:-.015em}
+.fcard h3.serif{font-size:1.55rem;font-weight:400;letter-spacing:-.005em;margin:.25rem 0 .4rem}
+.feat h2.serif{font-size:clamp(2rem,3.2vw,2.8rem);font-weight:400;letter-spacing:-.01em;line-height:1.05}
