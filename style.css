@@ -135,10 +135,10 @@ a:hover .arrow{background:var(--brand)}
 .dark{background:var(--dark);color:#fff}
 .dark .label{color:#94a3b8}
 .dark .more{color:#cbd5e1}.dark .more:hover{color:#fff}
-.fields{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.fields{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
 .fcard{display:flex;flex-direction:column;background:var(--dark-2);border-radius:var(--r);overflow:hidden}
-.fcard .img{background:#eef2f6;aspect-ratio:4/3;display:grid;place-items:center;padding:1.5rem;overflow:hidden}
-.fcard .img img{max-height:100%;object-fit:contain;mix-blend-mode:multiply;transition:transform .6s var(--ease)}
+.fcard .img{background:#eef2f6;aspect-ratio:3/2;overflow:hidden}
+.fcard .img img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
 .fcard:hover .img img{transform:scale(1.04)}
 .fcard .txt{padding:1.2rem 1.2rem 1.4rem;display:flex;justify-content:space-between;gap:1rem;align-items:flex-start}
 .fcard h3{font-size:1.15rem;font-weight:600;letter-spacing:-.03em;margin:.15rem 0 .35rem}
@@ -146,7 +146,8 @@ a:hover .arrow{background:var(--brand)}
 .fcard .n{font-size:.72rem;color:#94a3b8}
 .fcard .arrow{background:#fff;color:var(--ink)}
 .fcard:hover .arrow{background:var(--brand);color:#fff}
-@media(max-width:960px){.fields{grid-template-columns:1fr}.fcard .img{aspect-ratio:16/9}}
+@media(max-width:1100px){.fields{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.fields{grid-template-columns:1fr}}
 
 /* 리스트 행 (소식·프로젝트 공용) */
 .rows{border-top:1px solid var(--ink)}
@@ -177,8 +178,8 @@ body.sub>.ft{margin-top:auto}
 .feat{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center;
   padding-block:clamp(3rem,6vw,5rem);border-bottom:1px solid var(--line)}
 .feat:last-child{border-bottom:0}
-.feat .img{background:var(--surf);border-radius:var(--r);aspect-ratio:4/3;display:grid;place-items:center;padding:2rem}
-.feat .img img{max-height:100%;object-fit:contain;mix-blend-mode:multiply}
+.feat .img{background:var(--surf);border-radius:var(--r);aspect-ratio:3/2;overflow:hidden}
+.feat .img img{width:100%;height:100%;object-fit:cover}
 .feat h2{font-size:clamp(1.5rem,2.4vw,2rem);font-weight:500;letter-spacing:-.035em;margin:.5rem 0 1rem}
 .feat p{color:var(--ink-soft)}
 .kw{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:1.4rem}
